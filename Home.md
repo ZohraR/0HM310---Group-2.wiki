@@ -1,6 +1,6 @@
 ![diagram](https://github.com/user-attachments/assets/a8925d6f-a5d7-4644-8737-ec8f75ed9dda)
 
-The goal of this experience is to visualize the importance of flow regulation during highway driving, even though this might require the AV (Autonomous Vehicle) to cross state laws such as speed regulations or minimum distance requirements. Additionally, other concepts such as expected behaviour of traffic users and what an AV would or should do at complex situations that require assertive behaviour can be tested with this.
+The goal of the research is to asses the effect of AV assertiveness on the experience of its passengers and other road users. On one hand the vehicle can behave to 'dull' which is suboptimal for traffic flow, however, the too aggressive behaviour may lead to dangerous situations or an unpleasant driving experience. Vehicle behaviour, such as the AV (Autonomous Vehicle) being required to cross state laws such as speed regulations or minimum distance requirements, are part of this. Additionally, other concepts such as expected behaviour of traffic users and what an AV would or should do at complex situations that require assertive behaviour can be tested with this.
 
 **Concept**
 
