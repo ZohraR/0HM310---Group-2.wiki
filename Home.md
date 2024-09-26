@@ -6,6 +6,7 @@ The goal of the research is to asses the effect of autonomous vehicle (AV) asser
 
 A highway driving scenario is set up in which there are three vehicles, of which one is the AV. The goal of the AV (A) and the vehicle behind (B) is to overtake the truck (C). The scenario will be evaluated for a set of driving conditions, according to table below, at which the AV will switch lanes.
 
+<img width="998" alt="Screenshot 2024-09-26 at 16 00 21" src="https://github.com/user-attachments/assets/4e6a15db-698c-4d96-8966-5fc2bcf93786">
 
 A truck will be simulated driving a constant set speed of 80km/h on the right lane. An AV is driving behind the truck with a speed of 100km/h. A third car will drive 110km/h in the second lane, coming up to both truck and AV. This third car will also be the perspective of the experience user.
 
