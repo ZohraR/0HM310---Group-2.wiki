@@ -1,4 +1,4 @@
-![diagram](https://github.com/user-attachments/assets/a8925d6f-a5d7-4644-8737-ec8f75ed9dda)
+![image](https://github.com/user-attachments/assets/fa070154-263a-4ffa-898c-191f7c4df754)
 
 The goal of the research is to asses the effect of autonomous vehicle (AV) assertiveness on the experience of its passengers and other road users for a specific situation. On one hand the AV can behave to 'dull' which is suboptimal for drive duration of the AV, and traffic flow in general. However, too aggressive behaviour may lead to dangerous situations and an unpleasant driving experience. Vehicle behaviour, such as the AV being required to cross state laws (speed regulations or minimum distance requirements), are part of this which evokes additional ethical questions.
 
