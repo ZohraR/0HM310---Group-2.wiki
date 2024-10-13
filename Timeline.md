@@ -24,22 +24,31 @@ Ultimately, the decision was made to proceed with scenario 2: "Lane changing on 
 
 ## Week 3
 This week the scenario definition was finalized and uploaded to the Wiki's Hope Page. Additional aspects were considered for the scope of the project, such as valuating whether it is appropriate for an autonomous vehicle to briefly exceed the speed limit in the favour of overall safety. Another aspect was what is considered a 'comfortable' lane change, not only for the passengers inside the autonomous vehicle but also for the passengers in the other vehicle.
+
 The implementation of the scenario in Unity proved to be quite challenging. The complexity of both the scenario and the Unity project in combination with the absence of the supervising teacher, resulted in a setback in the overall planning.
 Due to the delays in implementing the project in Unity, the decision was made to divide tasks. One member will explore alternative methods for implementing the scenario in Unity, while another continues working with the existing project set up by the teacher.
 
 ## Week 4
-This week the full focus was on the implementation of the scenario. An alternative method was discovered by using Volvo's Unity template of their test track in Sweden. This template provided a new platform for the simulation of the scenario. As a result, more time was invested in understanding the simulatior's functionality and potential. 
+This week the full focus was on the implementation of the scenario. An alternative method was discovered by using Volvo's Unity template of their test track in Sweden. This template provided a new platform for the simulation of the scenario. As a result, more time was invested in understanding the simulatior's functionality and potential.
+ 
 Work done in the teacher's Unity project was paused this week, as the team concetrated on trying to apply the needed logic/programming for the scenario in a blank Unity project. This also involved learning Unity from scratch by using YouTube tutorials and step by step advancing for example from 2D examples to 3D examples, with how to implement prefabs of other projects or  to adding 'standard dynamics' to a model. Through practice and debugging, the underlying workprinciples of Unity became much clearer. 
 
 ## Week 5
-At the end of this week on Friday we had a guest lecture from Marieke Martens. At the end of this lecture she shared her thoughts and opinions on our project. Apparently she had wrote an article exactly on one of our theoretical aspects, which was if it's appropiate for the autonomous vehicle to exceed the speed limit for a small time frame in favour of the overal safety. This helped our approach on the project, knowing there was also theoretical reasoning available. 
-Furthermore she mentioned to add some sort of testing method to measure the 'comfortableness' of the passengers. We mentioned we thought about looking into what was considered a comfortable distance for two vehicles on the highway. We didn't think about the acceleration factor, that if we give the autonomous vehicle the option to increase speed, what the limit of acceleration should be. And if the that was considerate comfortable. Multiple sources (including our other course Smart Vehicle) has mentioned that an acceleration of max 1.1 m/s^2 is deemed comfortable enough for passengers in a car. 
-In addition to the theoretical part, we also had advancements in the practical part, the simulation of the scenario. With the Unity project of the teacher, an AV is made by simply following waypoints, with possibilities to stop and interchange speeds. Whilest looking further to find or code a script to automatically generate waypoints, also is looked into if it's possible to have two waypoint sets in which the AV can interchange in and with the press of a certain keyboardbutton the AV switches lanes. 
-With regards to the Volvo project, the additions of waypoints is achieved and the waypoints are followed by a block. 
+At the end of this week, on Friday, we had a guest lecture from Marieke Martens. She shared valuable insights and feedback on our project. Apparently she had written an article on one of the theoretical aspects we were exploring, whether it is appropiate for an autonomous vehicle to exceed the speed limit briefly in favour of the overall safety. This added depth to our approach, reassuring us that there is theoretical support for this concept.  
 
+Furthermore, she mentioned to add some sort of testing method to evaluate passenger comfort. For example that someone that is seated in the AV can press a button to show uncomfort when the AV changes lanes. We had already considered investigating what constitutes a "comfortable" distance between vehicles on the highway but hadn’t fully explored the impact of acceleration. Specifically if we allow the AV to exceed the speed limit, we need to determine what is then still deemed comfortable for the passengers. Multiple sources (including our other course Smart Vehicle) has mentioned that an acceleration of max 1.1 m/s^2 is deemed comfortable enough for passengers in a car. 
+
+In addition to the theoretical improvements, we made significant progress on the practical side of the project, the simulation of the scenario. In the Unity project provided by the teacher, we created an AV that follows waypoints, with the ability to stop and adjust speeds. We also began exploring methods to code or find a script that can automatically generate waypoints. We're investigating whether it's possible to use two sets of waypoints, allowing the AV to switch lanes at the press of a specific key.
+Regarding the Volvo project, we successfully added waypoints, and the system now has a block that follows these waypoints. The same advancements as mentioned with the Unity project will be also looked into regarding the Volvo simulator. 
 
 ## Week 6
-Advies van Bazilinksy over toevoegen van een button + problemen met toegang tot project van Joppe, deels daarmee verder deels zelf + bazilinksy
+This week, we decided to fully focus on the Volvo project, as it proved to be more successful when starting from scratch compared to implementing the scenario in the pre-designed environment provided by the teacher.
+
+One major setback we encountered was the size of the Volvo project, which made it too large to push to GitHub, preventing team members from accessing it. As a workaround, we decided to use OneDrive to store the project in the cloud. While this allows us to share the project, the drawback is that it can't be directly opened via the cloud, and we are still working on resolving that issue.
+
+In the meantime, we continue to work on getting the autonomous vehicle to switch lanes between two sets of waypoints, both in the Volvo simulator and teacher's simulation environment.
 
 ## Week 7
+
+## Week 8
  
