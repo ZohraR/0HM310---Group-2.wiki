@@ -1,4 +1,4 @@
-# Timeline of 0HM310 Project of Group 2 (Mike, Joppe and Zohra)
+# Timeline of 0HM310 Project of Group 2 (Joppe, Mike, Zohra)
 
 This wiki page documents the progress of the Societal Factors course project. Weekly updates highlight the advancements in applying theoretical concepts to the project and the development of its recreation in Unity.
 
