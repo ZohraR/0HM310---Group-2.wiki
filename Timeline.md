@@ -11,11 +11,13 @@ As a group we found that one suggested use-case didn't fully capture our interes
 Keeping these aspects in mind along with our own experiences, the following scenarios were created:
 
 1.  **Crossing a busy crosswalk**
+
 Upon leaving the train station of Eindhoven and continuing toward the TU/e Campus, you're initially faced with a zebra crossing that is often very crowded. Cars and taxi's that drop people of at the train station have to also cross this zebra crossing. As a human driver, getting through this crosswalk can be challenging if you don’t take the initiative to advance. So as a 'human' driver you must maintain eye contact with pedestrians and try to 'approach' the pedestrians as comfortable as possible, otherwise you could remain stuck for hours.
 As a human, you're able to judge when it's safe to make advances by observing pedestrians, for example (prematurely) cutting across the path of someone who is about to enter the crosswalk.
 But in the case of an autonomous vehicle, how will the pedestrians react or respond to the vehicle that makes the same advances with the same (programmed) logic as a human, without a 'human' to interact with?
 
 2. **Lane changing on the high way**
+
 When driving in the right lane of the highway you're mostly likely met with a truck which by law must stay in the right lane unless overtaking or performing a specific maneuver. Trucks are also restricted to a maximum speed of 80 km/h. As a driver of a regular vehicle, you're allowed to drive up to 100 km/h, meaning at some point, you'll need to overtake the truck by changing to the left lane. 
 Like in real life, in this scenario there's another vehicle already traveling in the left lane at a higher speed compared to yours because you've slowed down for the truck. 
 The challenge lies in determining what consitutes a comfortable lane change where all involved parties are also safeguarded. 
